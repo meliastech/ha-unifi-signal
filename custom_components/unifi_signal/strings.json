@@ -1,0 +1,83 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to UniFi",
+        "description": "Create an API key on your UniFi console under Settings > Control Plane > Integrations. This integration only reads data.",
+        "data": {
+          "host": "Console address",
+          "api_key": "API key",
+          "site": "Site",
+          "verify_ssl": "Verify SSL certificate"
+        },
+        "data_description": {
+          "host": "For example https://192.168.1.1",
+          "site": "Usually 'default'"
+        }
+      },
+      "reauth_confirm": {
+        "title": "New UniFi API key",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Can't reach the UniFi console.",
+      "invalid_auth": "The API key was rejected."
+    },
+    "abort": {
+      "already_configured": "This UniFi site is already set up.",
+      "reauth_successful": "API key updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "clients": {
+        "name": "Clients"
+      },
+      "satisfaction": {
+        "name": "Experience"
+      },
+      "ng_clients": {
+        "name": "2.4 GHz clients"
+      },
+      "ng_channel": {
+        "name": "2.4 GHz channel"
+      },
+      "ng_utilization": {
+        "name": "2.4 GHz channel utilisation"
+      },
+      "ng_tx_power": {
+        "name": "2.4 GHz transmit power"
+      },
+      "na_clients": {
+        "name": "5 GHz clients"
+      },
+      "na_channel": {
+        "name": "5 GHz channel"
+      },
+      "na_utilization": {
+        "name": "5 GHz channel utilisation"
+      },
+      "na_tx_power": {
+        "name": "5 GHz transmit power"
+      },
+      "6e_clients": {
+        "name": "6 GHz clients"
+      },
+      "6e_channel": {
+        "name": "6 GHz channel"
+      },
+      "6e_utilization": {
+        "name": "6 GHz channel utilisation"
+      },
+      "6e_tx_power": {
+        "name": "6 GHz transmit power"
+      },
+      "signal": {
+        "name": "Wi-Fi signal"
+      }
+    }
+  }
+}

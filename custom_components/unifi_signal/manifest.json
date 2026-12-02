@@ -1,0 +1,12 @@
+{
+  "domain": "unifi_signal",
+  "name": "UniFi Signal",
+  "codeowners": ["@meliastech"],
+  "config_flow": true,
+  "documentation": "https://github.com/meliastech/ha-unifi-signal",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/meliastech/ha-unifi-signal/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
